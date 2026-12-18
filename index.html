@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Privacy Policy | eBay Inventory Manager</title>
+<style>body{margin:4rem auto;padding:0 1.3rem;max-width:42rem;font:17px/1.65 system-ui;color:#203047}h1,h2{line-height:1.25}h2{font-size:1.25rem;margin-top:2rem}small{color:#146255;font-weight:650}</style>
+<main>
+<small>eBay Inventory Manager · Sandbox edition</small>
+<h1>Privacy Policy</h1>
+<p>This independent Windows application is for the operator’s own eBay Sandbox test account. It is not affiliated with eBay and does not accept other users.</p>
+<h2>What the app reads</h2>
+<p>The app requests only the <code>sell.inventory.readonly</code> scope through eBay OAuth. It reads inventory and offer data on demand to display active US test listings, including listing IDs, SKUs, titles, prices and currencies. It does not request orders or buyer information, change listings or process payments.</p>
+<h2>Authentication and storage</h2>
+<p>Sign-in takes place on eBay. The registered callback receives a temporary authorization code and a state value. The app exchanges the code with eBay. It uses Windows Data Protection API to protect the retained client credentials and access token in memory. It does not save refresh tokens for reuse.</p>
+<p>The app does not write credentials, tokens, API responses or listing data to files or logs. Closing the app ends the local session. Browser history, clipboard history and operating system storage are controlled separately. Closing the app does not revoke authorization at eBay.</p>
+<h2>Sharing and hosting</h2>
+<p>The app communicates with eBay Sandbox and does not sell or share inventory data with other parties. This policy page contains no analytics or forms. GitHub Pages logs visitor IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+<h2>Privacy questions</h2>
+<p>The owner of the GitHub repository publishing this page operates the app. For general questions, open an issue in that account’s public GitHub repository named <code>ebay-inventory-privacy</code>. Never post credentials, callback URLs, personal information or listing data.</p>
+</main>
+</html>
